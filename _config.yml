@@ -21,7 +21,7 @@ permalink_defaults:
 # Site settings
 SEOTitle: Season Notebook
 email: season.wang.06@gmail.com
-description: "Season 的個人部落格"
+description: "Season（王席臻）的個人部落格：軟體工程、攝影作品與海外交換生活紀錄。"
 keyword: "blog, travel, photography, technical"
 header-img: img/header_img/home-bg.jpg
 # signature: true #show signature
@@ -79,19 +79,23 @@ featured-condition-size: 0              # A tag will be featured if the size of 
 
 ## Friends
 friends:
-- title: 淨水器與濾芯圖解
-  href: https://water.aiseason.net/articles/tds/
+- title: 淨水器怎麼選 3D 圖解
+  href: https://water.aiseason.net/
 - title: 免費英文程度測驗
   href: https://4d-english.aiseason.net/
-- title: Jerry's Blog
+- title: Jerry 技術部落格
   href: https://jerry-blog.aiseason.net/
+- title: 恐龍倖存者網頁遊戲
+  href: https://dino.aiseason.net/
 friends_en:
-- title: Water filters explained
-  href: https://water.aiseason.net/en/articles/ro-vs-uf/
+- title: Water filters 3D guide
+  href: https://water.aiseason.net/en/
 - title: Free English level test
   href: https://4d-english.aiseason.net/
-- title: Jerry's Blog
+- title: Jerry's Tech Blog
   href: https://jerry-blog.aiseason.net/
+- title: Dino Survivor (Web Game)
+  href: https://dino.aiseason.net/
 
 # Menu, in this order
 menu:

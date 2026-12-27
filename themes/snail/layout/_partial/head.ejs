@@ -8,7 +8,7 @@
     <% const meta_desc = (page.summary || (page.description && String(page.description).replace(/\s+/g, ' ').trim()) || config.description); %>
     <% const raw_og = page['header-img'] || config['header-img']; const meta_img = /^https?:\/\//.test(raw_og) ? raw_og : (config.url.replace(/\/$/, '') + config.root + raw_og.replace(/^\//, '')); %>
     <meta name="description" content="<%= meta_desc %>">
-    <meta name="keyword"  content="<%= config.keyword %>">
+    <meta name="keywords"  content="<%= config.keyword %>">
     <link rel="shortcut icon" href="<%= config.root %>img/avatar.jpg">
     <!-- Place this tag in your head or just before your close body tag. -->
     <script async defer src="https://buttons.github.io/buttons.js"></script>
